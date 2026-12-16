@@ -10,9 +10,9 @@ Founded in Colorado in **2001**, **Technology by WBMB Inc.** builds practical AI
    - [Architecture & AI Comparison](https://agentrighthand.app/architecture)
    - [llms.txt](https://agentrighthand.app/llms.txt)
 
-2. **[ARH Smart Estimator](https://agentrighthand.app/estimator)**
-   A customizable 24/7 website quoting widget and Operator Dashboard with deterministic pricing rules (hourly, tiered day-caps, flat-rate), custom territory map boundaries, satellite property measurement, and 100% exclusive lead capture.
-   - [Free 3-Step Interactive Demo](https://agentrighthand.app/estimator#live-demo)
+2. **[Agent Right Hand Smart Estimator](https://agentrighthand.app/estimator)**
+   A customizable 24/7 website quoting widget and Operator Dashboard with a **Forever Free Starter ($0/mo, no credit card, up to 5 estimates/mo, 10-mile radius)** plan and **Pro** ($49/mo, $39/mo annual, or $499 10-Year Founders Pass) featuring deterministic pricing rules, custom territory map boundaries, satellite property measurement, CRM sync, and 100% exclusive lead capture.
+   - [Free Interactive Demo (No Login)](https://agentrighthand.app/portal/estimator/demo)
    - [Official 9-Page Estimator Guide](https://agentrighthand.app/estimator/guide)
    - [A2A Agent Card](https://agentrighthand.app/.well-known/agent.json)
 
